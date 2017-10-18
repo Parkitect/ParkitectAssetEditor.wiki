@@ -20,6 +20,6 @@ As every object deco objects support custom colors. Check [this](Custom-colors) 
 
 If `Is resizable` is enabled, players can resize the object in the game. The object will always have a size of 1 by default which is the same size as shown in the asset editor.
 
-**Min size**: Any value _lower_ than 1 will mean that the player can make the object smaller by a maximum of this value.
+**Min size**: Any value _lower_ than 1 will mean that the player can make the object smaller by a maximum of this value. For example: a value of 0.2 means the player can make the object 5 times smaller.
 
-**Max size**: Any value _higher_ than 1 will mean that the player can make the object larger by a maximum of this value.
+**Max size**: Any value _higher_ than 1 will mean that the player can make the object larger by a maximum of this value. For example: a value of 7 means the player can make the object 7 times larger.
