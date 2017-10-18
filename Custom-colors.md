@@ -2,7 +2,7 @@ Every object in Parkitect supports custom colors. You probably have used it befo
 
 _image of custom colors in game_
 
-> Check [this](custom-colors) page on how to setup your model to support custom colors.
+> Check [this](setting-up-custom-color-uv's) page on how to setup your model to support custom colors.
 
 When your model is setup correctly you can enable custom colors in the asset editor. 
 1. Check `Has custom colors` to enable support. 
