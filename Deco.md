@@ -2,7 +2,7 @@ Deco objects are static objects that serve no other purpose than for decoration.
 
 ## Color settings
 
-As every object deco objects support custom colors. Check [this](Custom-colors) page for more info on custom color settings.
+Every object support custom colors. Check [this](Custom-colors) page for more info on custom color settings.
 
 ## Placement settings
 
