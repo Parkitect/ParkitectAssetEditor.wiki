@@ -4,7 +4,11 @@ General
 
 Types
 -----
-- [Deco](deco)
-- [Trashbin](trashbin)
-- [Bench](bench)
-- [Lamp](lamp)
+* [Deco](deco)
+* [Wall](wall)
+* [Trashbin](trashbin)
+* [Bench](bench)
+* [Fence](fence)
+* [Lamp](lamp)
+* [Sign](sign)
+* [TV](tv)
