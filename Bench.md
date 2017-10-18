@@ -1,5 +1,9 @@
 Benches can be build on the side of paths. They have one or more seats where guests can sit on.
 
+## Color settings
+
+Every object support custom colors. Check [this](Custom-colors) page for more info on custom color settings.
+
 ## Bench settings
 
 **Has back rest**: wether guests sitting on this object can lean backwards (against a back rest).
