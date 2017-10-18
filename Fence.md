@@ -1,4 +1,4 @@
-Fences are like draggable walls. They have a 'flat' and optionally a 'post'.
+Fences are like draggable walls. They have a 'flat' and optionally a 'post'. The flat will be the object itself. Therefore you should model your flat and post seperately. Drag the flat object to the 'Drop to add' field to make it an asset.
 
 ## Fence settings
 
