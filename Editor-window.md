@@ -3,3 +3,12 @@ The editor window consists of multiple sections:
 * Asset pack Settings
 * Asset list
 * Asset settings
+
+## Asset pack settings
+
+**Name**: The name of your asset pack. This name will also be used as the name of the mod in-game.
+
+**Description**: A description of your asset pack. This description will also be used as the description of the mod in-game.
+
+**Archive assets**: Checking this setting will make the _Export Asset Pack_ button also export the whole "Assets" folder in your Unity project as a zip file. If you choose to upload the asset pack to the Steam Workshop, this zip file will get uploaded with it. This setting can serve as a backup. If you've lost the project or stopped working on it, you (or someone else) can download the asset pack from the Workshop and get the project files back from the zip file to continue working on it. 
+Our recommendation is to leave this setting on.
