@@ -1,7 +1,7 @@
 General
 -------
 - [Editor Window](editor-window)
-- [Modeling with custom colors](setting-up-custom-color-uv's)
+- [Materials](materials)
 
 Asset Types
 -----
