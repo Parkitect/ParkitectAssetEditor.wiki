@@ -6,5 +6,5 @@ Types
 -----
 - [Deco](deco)
 - [Trashbin](trashbin)
-- [Seating](seating)
+- [Bench](bench)
 - [Lamp](lamp)
