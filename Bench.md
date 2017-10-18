@@ -1,4 +1,4 @@
-Benches are, like trashbins, lamps, signs and tv's, a type of path attachments. That means they can only be build on paths.
+Benches can be build on the side of paths. They have one or more seats where guests can sit on.
 
 ## Bench settings
 
