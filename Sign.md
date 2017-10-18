@@ -1,4 +1,4 @@
-Signs are path attachments that are placed over or on the side of paths. They can also optionally show texts.
+Signs can be placed over or on the side of paths. They can also optionally show texts.
 
 ## Sign settings
 
