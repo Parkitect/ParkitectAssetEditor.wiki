@@ -1,4 +1,4 @@
-Lamps are, like benches, trashbins, signs and tv's, a type of path attachments. That means they can only be build on paths.
+Lamps currently do nothing special, they're simply decoration that can be placed alongside paths.
 
 ## Settings
 
