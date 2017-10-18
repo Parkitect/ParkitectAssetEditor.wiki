@@ -20,3 +20,19 @@ In the middle section you'll find the asset list. This list contains all the ass
 **Drop to add**: Drag a game object from the scene to this field to add it as an asset.
 
 **Asset list**: In this block there will be a button for every asset you've added so far. Click the button to select the asset. The asset's settings will be shown in the next section _Asset settings_
+
+## Asset settings
+
+If you've selected an asset in the asset list you can alter the settings of one asset in this section. There are 3 settings that every asset has:
+
+**Name**: The name of the asset.
+**Price**: The price of the asset in (in-game) dollars.
+**Type**: The type of this asset will determine which other settings are available. The types are:
+* [Deco](deco)
+* [Wall](wall)
+* [Trashbin](trashbin)
+* [Bench](bench)
+* [Fence](fence)
+* [Lamp](lamp)
+* [Sign](sign)
+* [TV](tv)
