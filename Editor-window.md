@@ -26,7 +26,9 @@ In the middle section you'll find the asset list. This list contains all the ass
 If you've selected an asset in the asset list you can alter the settings of one asset in this section. There are 3 settings that every asset has:
 
 **Name**: The name of the asset.
+
 **Price**: The price of the asset in (in-game) dollars.
+
 **Type**: The type of this asset will determine which other settings are available. The types are:
 * [Deco](deco)
 * [Wall](wall)
