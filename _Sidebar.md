@@ -2,7 +2,7 @@ General
 -------
 - [Editor Window](editor-window)
 
-Types
+Asset Types
 -----
 * [Deco](deco)
 * [Wall](wall)
