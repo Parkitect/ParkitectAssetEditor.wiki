@@ -10,4 +10,4 @@ When your model is setup correctly you can enable custom colors in the asset edi
 1. Check `Has custom colors` to enable support. 
 1. Select the amount of custom colors your model has in the `Color count` field. 
 
-After that you can pick the colors for your asset. Players can change the colors later in-game but this will be the default value.
+After that you can pick the colors for your asset. Players can change the colors later in-game but this will be the default value that will be selected in-game.
