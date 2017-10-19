@@ -1,7 +1,10 @@
-General
--------
-- [Editor Window](editor-window)
+Models
 - [Materials](materials)
+
+Editor window
+-------
+- [General](editor-window)
+- [Custom colors](custom-colors)
 
 Asset Types
 -----
