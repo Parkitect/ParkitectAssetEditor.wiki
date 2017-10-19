@@ -5,7 +5,7 @@ We've shipped four materials with the asset editor. These materials are special 
 * CustomColorsDiffuse
 * CustomColorsSpecular
 
-These materials all have the same texture, the 256 palette, and are used by most objects in Parkitect. Because of that the GPU can use one texture for almost all objects. **We also can guarantee that if you use these materials your assets will keep rendering properly in future game updates (ie. no pink rendered models). If you roll your own materials they may stop working in the future and you have to update your asset pack. That's why we strongly encourage you to use our materials.**
+These materials all have the same texture, the 256 palette, and are used by most objects in Parkitect. Because of that the GPU can use one texture for almost all objects. **We also can guarantee that if you use these materials your assets will keep rendering properly in future game updates. If you roll your own materials they may stop working in the future and you have to update your asset pack. That's why we strongly encourage you to use our materials.**
 
 As the name gives away we have diffuse, specular and custom color variant materials. 
 
