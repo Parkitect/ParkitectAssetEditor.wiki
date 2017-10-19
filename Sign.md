@@ -8,7 +8,7 @@ Every object support custom colors. Check [this](Custom-colors) page for more in
 
 **Text object**: the child game object of the sign that should show the text. Parkitect will replace the material on this object with the text material.
 
-## Setup text object
+## Setup sign object
 
 Your Sign object should consist of two models. The stand and a child text panel model, see the image below.
 
