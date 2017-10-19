@@ -1,10 +1,11 @@
-Models
-- [Materials](materials)
-
 Editor window
 -------
 - [General](editor-window)
 - [Custom colors](custom-colors)
+
+Models
+------
+- [Materials](materials)
 
 Asset Types
 -----
