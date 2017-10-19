@@ -1,6 +1,6 @@
 Walls are an extension of deco objects with the only difference that they can block paths.
 
-_image of blocking paths_
+![wall](https://i.imgur.com/UMmM7ff.png)
 
 Because walls are an extension of deco they share same [deco settings](deco).
 
