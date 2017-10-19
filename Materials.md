@@ -17,6 +17,8 @@ As you can see the 256 palette is a very simple texture with 256 colors and the 
 
 Next, map every face of the model to a color on the texture. The outlines of the face don't have to follow the outlines of a color. As long as every vertex is inside the square it will work correctly.
 
+Make sure the material name of your model matches with one of our models. Otherwise it will not be replaced properly in-game, leading to broken models in the future. Use `Diffuse` or `Specular` for non recolorable objects and `CustomColorsDiffuse` or `CustomColorsSpecular` for recolorable objects.
+
 Export the model as fbx, obj or another format that Unity can read and copy it to `Assets/Resources` in your asset project. Select the model and make sure the that "Material naming" has the value of "From model's material" in the inspector.
 
 ![material naming](https://i.imgur.com/Kzg2AWn.png)
@@ -34,4 +36,8 @@ In the bottom right of the 256 palette you see 4 special colors. Those are the c
     Color 2 Color 1
 
 ![256palette](https://camo.githubusercontent.com/b31fd2740482db72143a17283df5ac8b6a5def89/687474703a2f2f692e696d6775722e636f6d2f5131535343694a2e706e67)
+
+Map the faces of the objects that needs to be recolored to these 4 special colors. Don't skip a color with mapping. For example never use color 1, 3 and 4 but instead use color 1, 2 and 3.
+
+When you've mapped the colors you can read how you can enable recoloring [here](Custom-colors).
 
