@@ -35,7 +35,7 @@ In the bottom right of the 256 palette you see 4 special colors. Those are the c
     Color 4 Color 3
     Color 2 Color 1
 
-![256palette](https://camo.githubusercontent.com/b31fd2740482db72143a17283df5ac8b6a5def89/687474703a2f2f692e696d6775722e636f6d2f5131535343694a2e706e67)
+![256palette](https://i.imgur.com/TKxiTYh.png)
 
 Map the faces of the objects that needs to be recolored to these 4 special colors. Don't skip a color with mapping. For example never use color 1, 3 and 4 but instead use color 1, 2 and 3.
 
