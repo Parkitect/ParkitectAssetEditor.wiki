@@ -7,16 +7,31 @@ We've shipped four materials with the asset editor. These materials are special 
 
 As the name gives away there are diffuse, specular and custom color variant materials. 
 
-These materials all have the same texture, the 256 palette, and are used by most objects in Parkitect. Because of that the GPU can use one texture for almost all objects. **We also can guarantee that if you use these materials your assets will keep rendering properly in future game updates. If you roll your own materials they may stop working in the future and you have to update your asset pack. That's why we strongly encourage you to use our materials.**
+These materials all have the same texture, the 256 palette, and are used by most objects in Parkitect. Because of that the GPU can use one texture for almost all objects. **We also can guarantee that if you use these materials your assets will keep rendering properly in future game updates. If you roll your own materials they may (and probably will) stop working in the future and you have to update your asset pack. That's why we strongly encourage you to use our materials.**
 
+Using the materials
+------
+As you can see the 256 palette is a very simple texture with 256 colors and the largest part of Parkitect is build on these colors. To use them on your models you need to import the 256 palette texture in your 3d modeling program. The texture is shipped with the asset editor and is located at `Assets/Resources/Textures/256palette.tga`. The next step is to map the texture on your model, also called UV mapping. 
+
+> Tutorials on how to map uv's with your favorite 3d program can be easily found on the internet. 
+
+Next, map every face of the model to a color on the texture. The outlines of the face don't have to follow the outlines of a color. As long as every vertex is inside the square it will work correctly.
+
+Export the model as fbx, obj or another format that Unity can read and copy it to `Assets/Resources` in your asset project. Select the model and make sure the that "Material naming" has the value of "From model's material" in the inspector.
+
+![material naming](https://i.imgur.com/Kzg2AWn.png)
+
+> For some model formats you need to check the scale factor of the model in the inspector. For example, fbx needs a factor of 100 to match 1 unit with 1 tile in Parkitect.
 
 Custom coloring
 ------
-In the bottom right of the 256 palette you see 4 special colors. Those are the colors that will be recolored in-game. The pixels are in the following order:
+In the bottom right of the 256 palette you see 4 special colors. Those are the colors that can be recolored in-game. The pixels are in the following order:
 
     Indigo, Blue,
     Green, Red
 
     Color 4 Color 3
     Color 2 Color 1
+
+![256palette](https://camo.githubusercontent.com/b31fd2740482db72143a17283df5ac8b6a5def89/687474703a2f2f692e696d6775722e636f6d2f5131535343694a2e706e67)
 
