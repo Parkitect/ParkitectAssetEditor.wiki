@@ -1,4 +1,4 @@
-Every object in Parkitect supports custom colors. You probably have used it before.
+Some objects in Parkitect supports custom colors. You probably have used it before.
 
 _image of custom colors in game_
 
