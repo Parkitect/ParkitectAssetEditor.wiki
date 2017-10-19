@@ -10,7 +10,7 @@ Every object support custom colors. Check [this](Custom-colors) page for more in
 
 ## Setup screen object
 
-Your TV object should consist of two models. The pole with tv-case and a glass panel (called screen) model, see the image below.
+Your TV object should consist of two models. The pole with a TV encasing and a child glass panel model, see the image below.
 
 ![tv](https://i.imgur.com/EECsg4Q.png)
 
