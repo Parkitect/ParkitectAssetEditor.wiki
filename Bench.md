@@ -6,7 +6,8 @@ Every object support custom colors. Check [this](Custom-colors) page for more in
 
 ## Bench settings
 
-**Has back rest**: wether guests sitting on this object can lean backwards (against a back rest).
+**Has back rest**: whether guests sitting on this object can put their arm onto the back of the bench. Use the example bench included in the Asset Editor package as guide for the height of the back rest.
+![Back rest](https://i.imgur.com/0NL7OtF.png)
 
 ## Adding seats
 
