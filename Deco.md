@@ -10,7 +10,7 @@ Every object support custom colors. Check [this](Custom-colors) page for more in
 
 **Snaps to center**: whether this objects is snapped to the center of a tile (on) or the corner (off) by default.
 
-*Grid subdivision**: by default the placement grid of an object is the same size as 1 tile. This setting can make the placement grid smaller than a tile. A value of 3 will create a 3x3 grid within 1 tile.
+**Grid subdivision**: by default the placement grid of an object is the same size as 1 tile. This setting can make the placement grid smaller than a tile. A value of 3 will create a 3x3 grid within 1 tile.
 
 **Height delta**: the step size when the player raises/lowers the object. Most objects included with the game use a value of 0.25, so to make sure everything fits nicely together your custom objects should only change this if there's a good reason for it.
 
