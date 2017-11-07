@@ -2,7 +2,7 @@ Walls are an extension of deco objects with the only difference that they can bl
 
 ![wall](https://i.imgur.com/UMmM7ff.png)
 
-Because walls are an extension of deco they share same [deco settings](deco).
+Because walls are an extension of deco they share the same [deco settings](deco).
 
 ## Wall settings
 
