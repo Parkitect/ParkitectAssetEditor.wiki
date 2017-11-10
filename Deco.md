@@ -23,3 +23,9 @@ If `Is resizable` is enabled, players can resize the object in the game. The obj
 **Min size**: Any value _lower_ than 1 will mean that the player can make the object smaller by a maximum of this value. For example: a value of 0.2 means the player can make the object 5 times smaller.
 
 **Max size**: Any value _higher_ than 1 will mean that the player can make the object larger by a maximum of this value. For example: a value of 7 means the player can make the object 7 times larger.
+
+## Visibility settings
+
+**Can see through**: whether guests can "see through" this object (on) or whether it blocks the view (off). Should be on for most objects, especially small props or details. Only walls or bigger deco objects that roughly fill an entire tile should disable this to block the view.
+
+**Blocks rain**: whether guests are protected from rain while they are under this object (on) or not (off). Should be disabled for most objects. Only roofs or objects that fulfill a similar purpose (e.g. pavillions) should enable this.
