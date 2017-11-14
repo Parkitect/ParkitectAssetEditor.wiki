@@ -6,7 +6,7 @@ Every object support custom colors. Check [this](Custom-colors) page for more in
 
 ## Placement settings
 
-**Build on grid**: whether this object builds on a grid by default.
+**Build on grid**: whether this object can only be built on the grid (on) or can be placed freely (off).
 
 **Snaps to center**: whether this objects is snapped to the center of a tile (on) or the corner (off) by default.
 
