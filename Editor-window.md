@@ -38,3 +38,7 @@ If you've selected an asset in the asset list you can alter the settings of one 
 * [Lamp](lamp)
 * [Sign](sign)
 * [TV](tv)
+
+## Preview icon
+
+If you add an image called `preview.png` to your mod folder that'll used as preview icon for your mod inside the game and on Steam Workshop.
