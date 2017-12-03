@@ -41,5 +41,5 @@ In the bottom right of the 256 palette you see 4 special colors. Those are the c
 
 Your object can support a maximum of 4 custom colors. Map the faces of the objects that needs to be recolored to these 4 special colors. Don't skip a color with mapping. For example never use color 1, 3 and 4 but instead use color 1, 2 and 3.
 
-When you've mapped the colors you can read how you can enable recoloring [here](Custom-colors).
+When you've mapped the colors you also need to [enable recoloring](Custom-colors) on your object and set some default colors.
 
