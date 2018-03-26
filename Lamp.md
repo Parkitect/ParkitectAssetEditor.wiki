@@ -1,4 +1,5 @@
-Lamps currently do nothing special, they're simply decoration that can be placed alongside paths.
+Lamps currently do nothing special, they're simply decoration that can be placed alongside paths.  
+Check the [Lights](Lights) page to see how to add lights to your lamp.
 
 ## Color settings
 
