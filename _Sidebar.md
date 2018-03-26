@@ -6,6 +6,7 @@ Editor window
 Models
 ------
 - [Materials](materials)
+- [Lights](Lights)
 
 Asset Types
 -----
