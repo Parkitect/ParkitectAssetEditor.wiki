@@ -36,13 +36,13 @@ To use an actual light, add an empty GameObject to your custom object and positi
 The light type can either be "Point" or "Spot". Leave **shadows disabled** as that can have massive performance costs.  
 Some good default values are:
 ### For point lights
-Range: 4
-Intensity: 2
+* Range: 4
+* Intensity: 2
 
 ### For spot lights
-Range: 1.5
-Spot angle: 100
-Intensity: 2.5
+* Range: 1.5
+* Spot angle: 100
+* Intensity: 2.5
 
 
 You can also combine both effects of course:
