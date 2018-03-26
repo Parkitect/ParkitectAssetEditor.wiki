@@ -5,7 +5,7 @@ By default lights are always on, even during the day. For lights that should be 
 
 **Turn on at night**: whether this light only turns on during the night (on) or is always on (off).
 
-If your object uses [custom colors](custom-colors) these additional settings are available for actual lights (doesn't matter for glow effects):
+If your object uses [custom colors](custom-colors) these additional settings are available for actual lights (doesn't matter for glow effects since they use the custom colors from the material):
 
 **Use custom colors**: whether the emitted light should be tinted using one of the custom colors (on) or not (off).
 
