@@ -1,11 +1,13 @@
-We've shipped four materials with the asset editor. These materials are special treated by the game. The materials are:
+We've shipped some materials with the asset editor that you should use for your custom objects. These materials are special treated by the game. The materials are:
 
 * Diffuse
 * Specular
 * CustomColorsDiffuse
 * CustomColorsSpecular
+* CustomColorsDiffuseIllum
+* CustomColorsSpecularIllum
 
-As the name gives away there are diffuse, specular and custom color variant materials. The Specular materials are used for metallic looking materials and the Diffuse ones for anything else.
+As the name gives away there are two base materials: the Specular materials are used for metallic looking materials and the Diffuse ones for anything else. Then there are custom color variants that support having player-defined colors and illuminated variants that [glow at night](Lights).
 
 ![Diffuse vs Specular](https://imgur.com/j6vr990.png) 
 
