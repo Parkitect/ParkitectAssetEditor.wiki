@@ -41,4 +41,4 @@ If you've selected an asset in the asset list you can alter the settings of one 
 
 ## Preview icon
 
-If you add an image called `preview.png` to your mod folder that'll used as preview icon for your mod inside the game and on Steam Workshop.
+Replace the image located at `Resources/preview.png` with your own one. It will be used as preview icon for your mod inside the game and on Steam Workshop.
