@@ -4,10 +4,12 @@ We've shipped some materials with the asset editor that you should use for your 
 * Specular
 * CustomColorsDiffuse
 * CustomColorsSpecular
+* CustomColorsDiffuseTransparent
+* CustomColorsSpecularTransparent
 * CustomColorsDiffuseIllum
 * CustomColorsSpecularIllum
 
-As the name gives away there are two base materials: the Specular materials are used for metallic looking materials and the Diffuse ones for anything else. Then there are custom color variants that support having player-defined colors and illuminated variants that [glow at night](Lights).
+As the name gives away there are two base materials: the Specular materials are used for metallic looking materials and the Diffuse ones for anything else. Then there are custom color variants that support having player-defined colors and the additional variants of those that support transparency and illuminated ones that [glow at night](Lights).
 
 ![Diffuse vs Specular](https://imgur.com/j6vr990.png) 
 
