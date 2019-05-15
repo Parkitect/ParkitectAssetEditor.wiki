@@ -20,3 +20,4 @@ Asset Types
 * [Lamp](lamp)
 * [Sign](sign)
 * [TV](tv)
+* [Flat Rides](flat-rides)
