@@ -45,6 +45,6 @@ Double-click the animation controller located at Assets/Resources/Flat Rides/Fla
 
 ![animation](https://imgur.com/Z1vINVT.png)
 
-Select your ride in the Hierarchy, then assign the FlatRideAnimator to the "Controller" property of the Animator component.
+Select your ride in the Hierarchy, then in the Inspector assign the FlatRideAnimator to the "Controller" property of the Animator component.
 
-![controller](https://imgur.com/IR8bFAj.png)
+![controller](https://imgur.com/Drx4OhE.png)
