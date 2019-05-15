@@ -44,3 +44,7 @@ It's probably easiest to create seat markers in your modeling tool - simply crea
 Double-click the animation controller located at Assets/Resources/Flat Rides/FlatRideAnimator.controller. Select the "Run" state and assign your animation clip to the "Motion" property.
 
 ![animation](https://imgur.com/Z1vINVT.png)
+
+Select your ride in the Hierarchy, then assign the FlatRideAnimator to the "Controller" property of the Animator component.
+
+![controller](https://imgur.com/IR8bFAj)
