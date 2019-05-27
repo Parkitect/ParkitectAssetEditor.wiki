@@ -41,7 +41,7 @@ It's probably easiest to create seat markers in your modeling tool - simply crea
 
 ## Animation
 
-Double-click the animation controller located at Assets/Resources/Flat Rides/FlatRideAnimator.controller. Select the "Run" state and assign your animation clip to the "Motion" property.
+Double-click the animation controller located at Assets/Resources/Flat Rides/FlatRideAnimator.controller. Select the "Run" state and assign your animation clip to the "Motion" property. Most of the default rides in the game have an animation duration of around one minute which you should try to match for balance reasons.
 
 ![animation](https://imgur.com/Z1vINVT.png)
 
