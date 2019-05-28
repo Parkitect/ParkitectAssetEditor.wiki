@@ -17,7 +17,7 @@ You can give parts of your object a glow:
 
 ![](https://i.imgur.com/PVDsdaz.png)
 
-This is achieved by using the [CustomColorsDiffuseIllum/CustomColorsDiffuseSpecular material](Materials) on the parts of your object that should glow.  
+This is achieved by using the [CustomColorsDiffuseIllum/CustomColorsSpecularIllum material](Materials) on the parts of your object that should glow.  
 This effect has **no performance costs**, so you can use it as much as you want.
 
 ## Actual light effect
