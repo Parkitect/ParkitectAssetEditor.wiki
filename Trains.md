@@ -37,8 +37,6 @@ The wheels are not very clearly visible on some types of coasters or the curve r
 
 It's probably easiest to create seat markers in your modeling tool - simply create empty transforms named "Seat". Alternatively you can also add them in Unity.
 
-![seats](https://imgur.com/uHgBMrm.png)
-
 ## Restraints
 
 The restraints need to be opened by default in your car model and split into a separate part. The restraint pivots needs to be placed such that the restraint can rotate around its local X-Axis.  
