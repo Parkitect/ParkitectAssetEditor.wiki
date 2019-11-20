@@ -21,3 +21,4 @@ Asset Types
 * [Sign](sign)
 * [TV](tv)
 * [Flat Rides](flat-rides)
+* [Trains](trains)
