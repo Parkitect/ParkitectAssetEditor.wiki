@@ -29,3 +29,13 @@ If `Is resizable` is enabled, players can resize the object in the game. The obj
 **Can see through**: whether guests can "see through" this object (on) or whether it blocks the view (off). Should be on for most objects, especially small props or details. Only walls or bigger deco objects that roughly fill an entire tile should disable this to block the view.
 
 **Blocks rain**: whether guests are protected from rain while they are under this object (on) or not (off). Should be disabled for most objects. Only roofs or objects that fulfill a similar purpose (e.g. pavillions) should enable this.
+
+## Animations
+
+It is possible to trigger animations with the Effects Controller, for example when a person walks across a path or a train crosses a track segment. To make your animations able to get triggered, you need to:
+
+1. make sure that your object has an Animator at its root (add an Animator component in the Inspector tab for your object if it does not have one yet)
+1. assign a Controller to the Animator. There is an example Controller located at Assets/Resources/Triggered Objects/TriggeredObjectAnimator.controller that you can duplicate or modify.  
+![](https://i.imgur.com/qg7hVDs.png)
+1. Put your animation into the "Run" state, and assign another animation to the "Idle" state if you want. There are two trigger parameters that get sent to your controller: _TriggerStart_ whenever your animation gets triggered, and _TriggerEnd_ whenever the trigger for your animation is finished. In this example controller only _TriggerStart_ is used to transition from the Idle to the Run state. _TriggerEnd_ is not being used, the controller simply returns to the Idle state once the animation in the Run state is finished (especially if you're using a looping animation with a duration that can be configured by the player you should use _TriggerEnd_ to return to the Idle state). You can modify this if you want (for example by adding multiple states to play a different animation each time the object gets triggered or similar things).
+1. In the asset editor for your deco object, an "Animation trigger" section is available for objects that have an Animator component. Simply check the **Animation can be triggered** checkbox to make your object triggerable. If you want players to be able to change how long the animation can be played (which is mostly useful for looping animations) you can also check the **Customizable animation duration** checkbox.
