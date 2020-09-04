@@ -43,3 +43,32 @@ The restraints need to be opened by default in your car model and split into a s
 Configure the angle at which the closed restraint should be positioned by adjusting the **Closed angle** property. You'll see a preview of all affected restraints to assist you with determining the correct value for this property.
 
 ![restraints](https://i.imgur.com/fy9Sb97.png)
+
+## Car Type
+
+You can choose between 3 different car types: Normal (just a regular car that does nothing special), Spinning (a car that can spin freely depending on G-forces) and Swinging (a car that swings when going around curves, depending on G-forces).  
+Depending on the car type the car needs to be set up in a certain way and there are additional settings available.
+
+### Spinning
+
+Your car needs to have a transform called "spinAxis" somewhere in its hierarchy. Everything attached to that transform will be spinning freely around the local Y axis of that transform.  
+![spinning](https://i.imgur.com/srrAjbq.png)
+
+**Spin friction**: this value determines how fast the spinning slows down, with 0 = never and 1 = immediately
+
+**Spin strength**: this controls how much of an effect G-forces have on the spinning
+
+**Spin symmetry sides**: for some spinning cars there are multiple possible entrances/exits into the car that guests can take. If guests can enter/leave your car from 2 sides then leave the value at 2.
+
+### Swinging
+
+Your car needs to have a transform called "swingAxis" somewhere in its hierarchy. Everything attached to that transform will be swinging freely around the local Z axis of that transform.  
+![swinging](https://i.imgur.com/HhDid1f.png)
+
+**Swing friction**: this value determines how fast the swinging slows down, with 0 = never and 1 = immediately
+
+**Swing strength**: this controls how much of an effect G-forces have on the swinging
+
+**Max swing angle**: this determines how far to each side the car can swing before getting stopped hard
+
+**Swing arm length**: this determines how quick the pendulum movement is, with higher values = slower pendulum movement and lower values = faster pendulum movement
