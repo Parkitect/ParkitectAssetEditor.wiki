@@ -47,3 +47,22 @@ Your object can support a maximum of 4 custom colors. Map the faces of the objec
 
 When you've mapped the colors you also need to [enable recoloring](Custom-colors) on your object and set some default colors.
 
+Textured custom coloring
+------
+If you want to have textured objects with custom colors you'll need a base texture and a mask texture.  
+The base texture is pretty much a normal texture, but you probably want to keep the parts that are supposed to receive custom colors white or grayscale.
+
+![basetexture](https://i.imgur.com/m9xbg5Z.png)
+
+The mask texture is used to define which parts of the base texture receive which custom color. Just like with other custom colored objects, your object can use up to 4 different custom colors, which each color channel of the mask texture defining which custom color slot is being used (so red = custom color 1, green = custom color 2, blue = custom color 3 and alpha = custom color 4. Note that this means that you if you don't want to use color slot 4 the alpha channel should be black - most image editing tools set it to white by default and you'll have to clear it).
+
+![masktexture](https://i.imgur.com/zosYdDh.png)
+
+To use the textures on an object you'll have to create a new Material in Unity (for example, right-click somewhere in the Project tab and select Create -> Material). You'll have to use one of the following shaders on this material:
+* Parkitect/CustomColorsMaskedDiffuse
+* Parkitect/CustomColorsMaskedDiffuseCutout (for objects that need "transparency", especially useful for plants or decals)
+* Parkitect/CustomColorsMaskedSpecular
+
+![maskmaterial](https://i.imgur.com/rKdasqi.png)
+
+Finally, simply use the material you created on your object.
