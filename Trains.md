@@ -72,3 +72,7 @@ Your car needs to have a transform called "swingAxis" somewhere in its hierarchy
 **Max swing angle**: this determines how far to each side the car can swing before getting stopped hard
 
 **Swing arm length**: this determines how quick the pendulum movement is, with higher values = slower pendulum movement and lower values = faster pendulum movement
+
+### Dark Ride cars
+
+For dark ride cars (or other rides that can face a certain direction defined by the track), you can use the Normal car type and set up a transform called "spinAxis" somewhere in its hierarchy (just like with the Spinning cars). Everything attached to that transform will be spinning around the local Y axis of that transform to face the direction defined by the track.  
