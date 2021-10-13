@@ -58,6 +58,9 @@ The mask texture is used to define which parts of the base texture receive which
 
 ![masktexture](https://i.imgur.com/zosYdDh.png)
 
+After importing the mask texture into Unity, make sure that the "sRGB" checkbox is off in the texture import settings.
+![masktexture_settings](https://i.imgur.com/DgCyzpc.png)
+
 To use the textures on an object you'll have to create a new Material in Unity (for example, right-click somewhere in the Project tab and select Create -> Material). You'll have to use one of the following shaders on this material:
 * Parkitect/CustomColorsMaskedDiffuse
 * Parkitect/CustomColorsMaskedDiffuseCutout (for objects that need "transparency", especially useful for plants or decals)
