@@ -3,6 +3,7 @@ We've shipped some materials with the asset editor that you should use for your 
 * Diffuse
 * Specular
 * CustomColorsDiffuse
+* CustomColorsGlossy
 * CustomColorsSpecular
 * CustomColorsDiffuseTransparent
 * CustomColorsSpecularTransparent
