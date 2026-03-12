@@ -80,7 +80,14 @@ For dark ride cars (or other rides that can face a certain direction defined by 
 ## Animated Cars
 
 For some types of cars you might want to use an animation that's more detailed than just spinning the cars wheels (i.e. for a miniature railway you might want to animate some pistons).
-For this you need to put an Animator component on the car. Give the animator an Animator Controller that has your cars animation. Add a float parameter called `TrainSpeed` to the animator and use it as speed multiplier for the animation state.
+For this you need to put an Animator component on the car. Give the animator an Animator Controller that has your cars animation. Add a float parameter called `TrainSpeed` to the animator controller and use it as speed multiplier for the animation state.
 Your animation should be timed such that the train in your animation moves at a speed of one unit per second. If this isn't possible (due to also having to loop seamlessly) you could alternatively make a one second long animation where the wheels turn once and then set the speed in the animator to 1.0 / wheel circumference.
 
 ![animparam](https://i.imgur.com/B4ZcemY.png)
+
+Additionally there's some triggers that you can put on your animator controller to play special animations on certain events:
+
+* TrainOnEnteringStation
+* TrainOnWaitingForPassengers
+* TrainOnLeavingStation
+* TrainOnDriving
