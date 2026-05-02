@@ -91,3 +91,5 @@ Additionally there's some triggers that you can put on your animator controller 
 * TrainOnWaitingForPassengers
 * TrainOnLeavingStation
 * TrainOnDriving
+* CarOnEnteringBlockBrake
+* CarOnLeavingBlockBrake
