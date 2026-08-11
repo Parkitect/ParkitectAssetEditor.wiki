@@ -9,6 +9,7 @@ We've shipped some materials with the asset editor that you should use for your 
 * CustomColorsSpecularTransparent
 * CustomColorsDiffuseIllum
 * CustomColorsSpecularIllum
+* CutRideWaterHole
 
 As the name gives away there are three base materials: the Specular materials are used for metallic looking materials; Glossy is for plastic-looking materials; and the Diffuse ones for anything else. Then there are custom color variants that support having player-defined colors and the additional variants of those that support transparency and illuminated ones that [glow at night](Lights).
 
@@ -70,3 +71,7 @@ To use the textures on an object you'll have to create a new Material in Unity (
 ![maskmaterial](https://i.imgur.com/rKdasqi.png)
 
 Finally, simply use the material you created on your object.
+
+CutRideWaterHole
+------
+This material masks out any water on water rides. Use it for example on a log flume boat by adding a plane with this material to mask out any water from the log flume below the plane.
