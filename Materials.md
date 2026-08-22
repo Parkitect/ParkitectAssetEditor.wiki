@@ -78,3 +78,4 @@ Finally, simply use the material you created on your object.
 CutRideWaterHole, CutWaterHole, CutTerrainHole, CutTerrainAndWaterHole
 ------
 These materials masks out ride water/natural water/terrain. Use it for example on a log flume boat by adding a plane with CutRideWaterHole to mask out any water from the log flume below the plane.
+If you want to use these materials they need to be on a mesh that's separate from your ride vehicle, otherwise the vehicle might not render anymore.
